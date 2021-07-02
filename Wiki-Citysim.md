@@ -1,9 +1,9 @@
-How **CitySim** XML code work ? !![My Unicorn](https://github.com/.png).
+How does **CitySim** XML code work ? ![My Unicorn](https://github.com/GuillaumeDeterville/monsiteweb/blob/main/logo%20citysim.png).
 <div class="container">
   <h1 class="level-1 rectangle">CitySim</h1>
   <ol class="level-2-wrapper">
     <li>
-      <h2 class="level-2 rectangle">District</h2>
+      <h2 class="level-2 rectangle">the header</h2>
       <ol class="level-3-wrapper">
         <li>
           <h3 class="level-3 rectangle">Manager A</h3>
@@ -83,9 +83,5 @@ How **CitySim** XML code work ? !![My Unicorn](https://github.com/.png).
   </ol>
 </div>
 
-<footer class="page-footer">
-  <span>made by </span>
-  <a href="https://georgemartsoukos.com/" target="_blank">
-    <img width="24" height="24" src="https://assets.codepen.io/162656/george-martsoukos-small-logo.svg" alt="George Martsoukos logo">
-  </a>
-</footer>
+
+
