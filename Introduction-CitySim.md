@@ -3,4 +3,14 @@
 
 # Introduction
 
-The purpose of this wiki is to help you in the creation of your XML code. Each page will be accompanied by a sample XML code directly from the XML code of the city of Fribourg in Switzerland. The climate file . cli is therefore also that of Fribourg.
+The purpose of this wiki is to help you in the creation of your XML code. Each page of this wiki explains a piece of XML code needed for Citysim. Each page will be accompanied by a sample XML code directly from the XML code of the city of Fribourg in Switzerland. The climate file . cli is therefore also that of Fribourg. 
+
+## How download Citysim ? 
+
+Click here to download [Citysim](http://www.kaemco.ch/download.php)
+
+# How does XML code CitySim work ? 
+
+This organization chart will help you to understand what the XML code contains. 
+
+![](https://github.com/GuillaumeDeterville/monsiteweb/blob/main/Sche%CC%81ma%20citysim.png)
