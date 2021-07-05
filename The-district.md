@@ -2,13 +2,15 @@
 # The district
 ![photo district](https://github.com/GuillaumeDeterville/monsiteweb/blob/main/district.png)
 
-The district description starts with a Tag District. The district contains all geometrical and physical information about the buildings in it. It is in the district tag that all the information can be found. It is a set of buildings. The District tag can contain at least 2 buildings and can be as big as a city.
+The district description starts with a Tag District. The district contains all geometrical and physical information about the buildings in it. It is in the district tag that all the information can be found. It is a set of buildings. The District tag can contain at least 2 buildings and can be as big as a city. There are too many tags in the District to put them on this page. They are therefore dispatched in the following pages: 
+
+
 
 ### Example 
 
 `<District>`
 
-It is followed by far field obstruction profile, wall types, allv building and finally ground surfaces.
+It is followed by far field obstruction profile, wall types, all building and finally ground surfaces.
 
 
 # Far Field Obstruction profile
