@@ -14,6 +14,34 @@ d305="1" d306="1" d307="1" d308="1" d309="1" d310="1" d311="1" d312="1" d313="1"
 
 It defines yearly occupancy profile identified with id number 1 and di represents the daily profile associated with the ith day where i is from 1 to 365. For example, d89 represents the 89th day with daily profile corresponding to id 1.
 
+# Activity Types 
+In each Tag **District** there are as many Tags **ActivityType** as necessary for the simulation. Each activity type contains different activities and the hourly mean activity probability [0,1] and the device type.
+
+### Example 
+`<ActivityType id="1" name="Sample Activity">`<br>`
+<Activity name="activity 1" p1="0.1" p2="0.1" p3="0.2" p4="0.2" p5="0.3" p6="0.3" p7="0.4" p8="0.5" p9="0.6" p10="0.6"
+p11="0.8" p12="0.6" p13="0.1" p14="0.1" p15="0.2" p16="0.2" p17="0.3" p18="0.3" p19="0.4" p20="0.5" p21="0.6"
+p22="0.6" p23="0.8" p24="0.6" deviceType="1"/>`<br>`
+<Activity name="activity 2" p1="0.5" p2="0.3" p3="0.3" p4="0.4" p5="0.4" p6="0.2" p7="0.2" p8="0.2" p9="0.3" p10="0.3"
+p11="0.1" p12="0.3" p13="0.5" p14="0.3" p15="0.3" p16="0.4" p17="0.4" p18="0.2" p19="0.2" p20="0.2" p21="0.3"
+p22="0.3" p23="0.1" p24="0.3" deviceType="1"/>`<br>`
+<Activity name="activity 3" p1="0.4" p2="0.6" p3="0.5" p4="0.4" p5="0.3" p6="0.5" p7="0.4" p8="0.3" p9="0.1" p10="0.1"
+p11="0.1" p12="0.1" p13="0.4" p14="0.6" p15="0.5" p16="0.4" p17="0.3" p18="0.5" p19="0.4" p20="0.3" p21="0.1"
+p22="0.1" p23="0.1" p24="0.1" deviceType="2"/> `<br>`
+</ActivityType>`
+
+
+It defines a activity type referred by the id number 1 and contains 3 activities (activity 1, activity 2 and activity 3). For example, for the activity 1, hourly mean probability is given and the device type id as 1.
+
+
+
+The probability of the occurrence of the activities is mutually exclusive i.e. at any given time only one activity will be performed. 
+The cumulative probability of the activities for the same hour should be 1. The program will calculate the cumulative probability and the user need to give only the hourly mean probability of the occurrence. For example, for the time step 6 (p6), the mean probability of occurrence of “activity 1”, “activity 2” and “activity 3” is given as 0.3, 0.2 and 0.5. The cumulative probability will be calculated as given below:
+0 >= “activity 1” <= 0.3 0.3 > “activity 2” <= 0.5 0.5 > “activity 3” <= 1
+The activity will be chosen based on the random number generated between 0 and 1. For example, if the number generated is 0.4 then “activity 2” will be selected and the device type is 1 will be used to determine the device usage profile. The activities can be written in any order.
+
+
+
 # Device types
 
 In each Tag **District** there are as many Tags **DeviceType** as necessary for the simulation. Each device type contains different devices and for each device the average power (W), the sensible heat gain convective and radiative fractions and the hourly mean usage probability [0,1].
