@@ -57,5 +57,78 @@ Finally, a composite for a Roof or Ground can be simplified by giving only the c
 
 `<Composite id="9" Uvalue=”0.2” name="Minergie">`
 
+## GroundSurface
+
+In the Tag **GroundSurfaces** there are as many Tags **Ground** as necessary to describe buildings neighbouring ground.
+
+### Example 
+
+`<GroundSurface>`<br>`
+<Ground id="55" ShortWaveReflectance="0.2" type="8" kfactor="1" detailedSimulation ="true"> <V0 x="15" y="30" z="0.0"/>`<br>`
+<V1 x="15 " y="25 " z="0.0"/>`<br>`
+<V2 x="40 " y="25 " z="0.0"/>`<br>`
+</Ground>`<br>`
+<Ground id="56" ShortWaveReflectance="0.3" type="8" kfactor="0" >`<br>`
+<V0 x="15 " y="30 " z="0.0"/>`<br>`
+<V1 x="40 " y="25 " z="0.0"/>`<br>`
+<V2 x="40" y="30 " z="0.0"/>`<br>`
+</Ground>`<br>`
+</GroundSurface>`
+
+It refers to two triangular ground surfaces of type number 8 and of shortwave reflectance 0.2 and 0.3. kfactor represents the green surface where 0 represents no green (such as asphalt, cemented, concrete, etc.) and 1 represents a fully watered green surface.
+For the ground surface id 55, detailedSimulation is true which represents a detailed calculation of the ground surface temperature without lumping the different layers present inside the ground. This consumes more computational time but is more accurate whereas simplified represents a lumped model which is faster in computation and less accurate.
+Note: by default, grounds will be simulated using the simplified model when the detail tag is missing.
+
+## Trees
+
+In the tag **Trees**, there are as many **Tree** tags as necessary. A Tree tag represents a tree or a simplified forest. It contains one **Leaf** and one or more **Trunc** tags. A **Trunc** tag represents a single side of the trunk, and there are usually at least 4 of them.
+
+### Example 
+
+`<Tree class="C3" deciduous="false" id="34" key="Tree34" leafAreaIndex="1" leafDistance="1" leafWidth="0.1" name="Platane à feuilles d' érable">`<br>`
+<Leaf LongWaveEmissivity="0.95" ShortWaveReflectance="0.3" id="35">`<br>`
+<V0 x="137.53599999845028" y="-561.4200000008568" z="628.5086689316406" />`<br>`
+ <V1 x="136.53599999845028" y="-559.6880000008568" z="628.5086689316406" /> `<br>`
+<V2 x="134.53599999845028" y="-559.6880000008568" z="628.5086689316406" /> `<br>`
+<V3 x="133.53599999845028" y="-561.4200000008568" z="628.5086689316406" /> `<br>`
+<V4 x="134.53599999845028" y="-563.1520000008568" z="628.5086689316406" /> `<br>`
+<V5 x="136.53599999845028" y="-563.1520000008568" z="628.5086689316406" />`<br>`
+</Leaf>`<br>`
+<Trunc LongWaveEmissivity="0.95" ShortWaveReflectance="0.3" id="36">`<br>`
+<V0 x="2578197.837999998" y="1183026.8199615234" z="621.5086689316406" /> `<br>`
+<V1 x="2578197.837999998" y="1183026.8199615234" z="628.5086689316406" /> `<br>`
+<V2 x="2578197.8679999984" y="1183026.7679999992" z="628.5086689316406" />`<br>`
+ <V3 x="2578197.8679999984" y="1183026.7679999992" z="621.5086689316406" />`<br>`
+</Trunc>`<br>`
+(more Trunc tags...)
+</Tree>`
+
+Specific Tree tag attributes :
+* class : represents the type of tree. Currently, only “C3” is supported
+* deciduous : whether the tree loses its leaves during winter
+* leafWidth : Dimension of the specific leaf, in meters
+* leafDistance : Distance between each surface, in meters (default to 1)
+
+## Shading Surface 
+
+Some elements can shade a part of the analysed building and do not need to be simulated. It’s possible such element in the file to simulate only the shadow of the element without other computation as following :
+
+`<ShadingSurface>`<br>`
+<Surface id="54" type="10” ShortWaveReflectance="0.2">`<br>`
+<V0 x="56.33630857784846" y="-87.43429282902677" z="0.0"/>`<br>`
+ <V1 x="56.33630857784846" y="2.6159466366386184" z="0.0"/> `<br>`
+<V2 x="156.28604298012556" y="2.6159466366386184" z="0.0"/>`<br>`
+ <V3 x="156.28604298012556" y="-87.43429282902677" z="0.0"/> `<br>`
+</Surface>`<br>`
+</ShadingSurface>`
+
+Sometimes, ones has to be carefull, if the surface has to generate shadow in two direction, the same element must appear two times. In both, there is the same vertices but in two opposite direction
+(v0-v1-v2-v3; v3-v2-v1-v0).
+
+
+
+
+
+
 
 
