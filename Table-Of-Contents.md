@@ -27,15 +27,15 @@ To have the information about any Tag please click on the next link :
 
 * [DeviceType](https://github.com/GuillaumeDeterville/github-slideshow/wiki/The-occupant-Profile#device-types)
 
-* [Composite]()
+* [Composite](https://github.com/GuillaumeDeterville/github-slideshow/wiki/The-district#wall-roof-and-ground-types)
 
-* [FarFieldObstruction]()
+* [FarFieldObstruction](https://github.com/GuillaumeDeterville/github-slideshow/wiki/The-district#far-field-obstruction-profile)
 
-* [Trees]()
+* [Trees](https://github.com/GuillaumeDeterville/github-slideshow/wiki/The-district#trees)
 
-* [GroundSurface]()
+* [GroundSurface](https://github.com/GuillaumeDeterville/github-slideshow/wiki/The-district#groundsurface)
 
-* [Shading]()
+* [Shading](https://github.com/GuillaumeDeterville/github-slideshow/wiki/The-district#groundsurface)
 
 
 
