@@ -1,15 +1,14 @@
 # Table of contents
 
-Here you can find the table of contents of this wiki. The diagrams below help you to understand the CitySim XML code. You just have to click on the link of a topic to be redirected to its explanation. 
+The table of contents is the reference for this wiki. Here you can find the table of contents of this wiki. The diagrams below help you to understand the CitySim XML code. You just have to click on the link of a topic to be redirected to its explanation. 
 
 ## Understanding the diagrams
 
-There is 3 diagrams with a main Tag in the centre and all related branches. 
+There is 3 diagrams with a main Tag in the centre and all related branches. To have the information about any Tag please click on the next link : 
 
 ##  CitySim XML guide 
 ![](https://github.com/GuillaumeDeterville/monsiteweb/blob/main/diagrams%20%20CitySim.png)
 
-To have the information about any Tag please click on the next link : 
 
 * [Simulation](http://www.kaemco.ch/)
 
