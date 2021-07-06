@@ -45,7 +45,7 @@ The activity will be chosen based on the random number generated between 0 and 1
 
 # DHW Profile
 
-In each Tag District there are as many Tags DHW profile as necessary for the simulation. Each DHW profile type contains daily DHW profile and yearly profile. 
+In each Tag **District** there are as many Tags **DHW profile** as necessary for the simulation. Each **DHW profile** type contains daily DHW profile and yearly profile. 
 
 ### Example
 
