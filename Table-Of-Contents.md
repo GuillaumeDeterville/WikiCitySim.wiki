@@ -5,8 +5,40 @@ Here you can find the table of contents of this wiki. The diagrams below help yo
 ## Understand the diagrams
 
 There is 3 diagrams with a main Tag in the centre and all related branches. 
+
 ##  CitySim XML guide 
 ![](https://github.com/GuillaumeDeterville/monsiteweb/blob/main/diagrams%20%20CitySim.png)
+
+To have the information about any Tag please click on the next link : 
+
+* [Simulation](http://www.kaemco.ch/)
+
+* [Climate](https://github.com/GuillaumeDeterville/github-slideshow/wiki/The-Climate-File)
+
+* [District](https://github.com/GuillaumeDeterville/github-slideshow/wiki/The-district)
+
+* [DHWYearProfile]()
+
+* [DHWDayProfile]()
+
+* [OccupancyYearProfile]()
+
+* [OccupancyDayProfile]()
+
+* [DeviceType]()
+
+* [Composite]()
+
+* [FarFieldObstruction]()
+
+* [Trees]()
+
+* [GroundSurface]()
+
+* [Shading]()
+
+
+
 
 ## The Diagram Building
 
