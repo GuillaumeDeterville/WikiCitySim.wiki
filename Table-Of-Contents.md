@@ -44,5 +44,58 @@ To have the information about any Tag please click on the next link :
 
 ![](https://github.com/GuillaumeDeterville/monsiteweb/blob/main/Diagramme%20Building.png)
 
+
+* [Energie]()
+
+* [SubStation]()
+
+* [ThermalZone]()
+
+* [Zones]()
+
+* [HeatTank]()
+
+* [CoolTank]()
+
+* [Roof]()
+
+* [Wall]()
+
+* [Floor]()
+
+* [Occupant]()
+
+* [Shading]()
+
+* [ZoneSurface]()
+
+
+
+
 ## The diagram Energy Center
 ![](https://github.com/GuillaumeDeterville/monsiteweb/blob/main/Diagramme%20EnergyCenter.png)
+
+
+* [ThermalStation]()
+
+* [Storage]()
+
+* [Network]()
+
+* [Pump]()
+
+* [PresureSetPoint]()
+
+* [TemperatureSetPoint]()
+
+* [Boiler]()
+
+* [NoodPair]()
+
+* [ThermalStationNoodPair]()
+
+* [SubStationNoodPair]()
+
+* [PipePair]()
+
+
