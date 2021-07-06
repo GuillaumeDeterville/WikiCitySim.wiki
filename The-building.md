@@ -19,7 +19,7 @@ They are three tanks of 0.01 m3 of a liquid of density 1000 kg/m3, specific heat
 
 # Zone
 
-In each Tag Building there are as many Tags Zones as necessary to describe the building. Each Zone corresponds to a thermal zone and contains Walls, Roofs, Floors, Surfaces and ZoneSurfaces.
+In each Tag **Building** there are as many Tags **Zones** as necessary to describe the building. Each **Zone** corresponds to a thermal zone and contains Walls, Roofs, Floors, Surfaces and ZoneSurfaces.
 Moreover, it contains the zone id, volume, the total losses due to linear and ponctual thermal bridges and if the zone is situated on the ground floor. 
 
 ### Example 
