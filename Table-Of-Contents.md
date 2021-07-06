@@ -51,23 +51,23 @@ To have the information about any Tag please click on the next link :
 
 * [ThermalZone]()
 
-* [Zones]()
+* [Zones](https://github.com/GuillaumeDeterville/github-slideshow/wiki/The-building#zone)
 
 * [HeatTank]()
 
 * [CoolTank]()
 
-* [Roof]()
+* [Roof](https://github.com/GuillaumeDeterville/github-slideshow/wiki/The-building#roofs)
 
-* [Wall]()
+* [Wall](https://github.com/GuillaumeDeterville/github-slideshow/wiki/The-building#walls)
 
-* [Floor]()
+* [Floor](https://github.com/GuillaumeDeterville/github-slideshow/wiki/The-building#floors)
 
-* [Occupant]()
+* [Occupant](https://github.com/GuillaumeDeterville/github-slideshow/wiki/The-building#occupants)
 
-* [Shading]()
+* [Shading](https://github.com/GuillaumeDeterville/github-slideshow/wiki/The-building#shading)
 
-* [ZoneSurface]()
+* [ZoneSurface](https://github.com/GuillaumeDeterville/github-slideshow/wiki/The-building#zonesurface)
 
 
 
