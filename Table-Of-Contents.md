@@ -72,7 +72,7 @@ To have the information about any Tag please click on the next link :
 
 
 
-## The diagram Energy Center
+## The diagram District Energy Center
 ![](https://github.com/GuillaumeDeterville/monsiteweb/blob/main/Diagramme%20EnergyCenter.png)
 
 
@@ -80,22 +80,22 @@ To have the information about any Tag please click on the next link :
 
 * [Storage](https://github.com/GuillaumeDeterville/github-slideshow/wiki/DIstrict-Energy-Center#storage)
 
-* [Network]()
+* [Network](https://github.com/GuillaumeDeterville/github-slideshow/wiki/DIstrict-Energy-Center#network)
 
 * [Pump](https://github.com/GuillaumeDeterville/github-slideshow/wiki/DIstrict-Energy-Center#pump)
 
 * [PresureSetPoint](https://github.com/GuillaumeDeterville/github-slideshow/wiki/DIstrict-Energy-Center#presuresetpoint)
 
-* [TemperatureSetPoint]()
+* [TemperatureSetPoint](https://github.com/GuillaumeDeterville/github-slideshow/wiki/DIstrict-Energy-Center#temperaturesetpoint)
 
 * [Boiler](https://github.com/GuillaumeDeterville/github-slideshow/wiki/DIstrict-Energy-Center#boiler)
 
-* [NoodPair]()
+* [NoodPair](https://github.com/GuillaumeDeterville/github-slideshow/wiki/DIstrict-Energy-Center#network)
 
-* [ThermalStationNoodPair]()
+* [ThermalStationNoodPair](https://github.com/GuillaumeDeterville/github-slideshow/wiki/DIstrict-Energy-Center#network)
 
-* [SubStationNoodPair]()
+* [SubStationNoodPair](https://github.com/GuillaumeDeterville/github-slideshow/wiki/DIstrict-Energy-Center#network)
 
-* [PipePair]()
+* [PipePair](https://github.com/GuillaumeDeterville/github-slideshow/wiki/DIstrict-Energy-Center#network)
 
 
