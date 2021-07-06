@@ -89,17 +89,24 @@ The **DistrictEnergyCenter** tag contains a child element **Network**. It needs 
 <SupplyPipe buriedDepth="1" insulationThick="0.1" insulationkValue="0.04"/> <ReturnPipe buriedDepth="1" insulationThick="0.1" insulationkValue="0.04"/>`<br>`
 </PipePair> </Network>`
 
+## NodePair
+
 The **NodePair**, **ThermalStationNodePair** and **SubstationNodePair** all have the same format. They need an attribute “id”, which is an integer unique to the whole District, not just the current DistrictEnergyCenter. This means that, for example, any **NodePair** in **DistrictEnergyCenter** of id=1 has a different id than any **SubstationNodePair** in **DistrictEnergyCenter** of id=2. They also have attribute “z” which is the altitude in meters. The node pairs represent two corresponding (or “parallel”) nodes of the network, one is in the supply network, the other in the return network. A node can be a junction between multiple pipes (eg a tee fitting such as in NodePair) or the connection between a pipe and a substation (such as in SubstationNodePair), etc.
 
+### Example 
+
+` <NodePair id="13" z="1500"/>`<br>`
+ <SubstationNodePair id="14" z="1500"/>`<br>`
+  <NodePair id="15" z="1500"/>`
 
 The **PipePair** represents the two parallel pipes in the network. They need an attribute “id”, which is an integer unique to the whole **District**, not just the current DistrictEnergyCenter. A second attribute is “interPipeDistance” in meters, which is the distance between the central axes of the two parallel pipes. Attribute “length” in meters is the length of the pipes. Attribute “innerRadius” in meters is the radius inside which the fluid flows, so it doesn’t take into account the thickness of the metal pipe nor the insulator (note that this is the same radius for both pipes). Then there are attributes “node1” and “node2”, they contain the ids of the two node pairs that this PipePair connects. Note that they can connect two NodePairs or one NodePair to oneThermalStationNodePair, etc.
 The PipePair contains two child elements, the SupplyPipe and the ReturnPipe, to offer the possibility to have different parameters. Each Pipe requires attribute “insulationThick” which is the insulation thickness in meters, the attribute “insulationkValue” which is the insulation thermal conductivity in W/(K*m) and the attribute “buriedDepth” which the depth below the surface of the pipe in meters.
 
+### Example 
 
-
-
-
-
-
+`<PipePair id="0" node1="0" node2="2" length="26.02797805189775" innerRadius="0.04445" interPipeDistance="0.5">`<br>`
+<SupplyPipe insulationThick="0.055549999999999995" insulationkValue="0.023" buriedDepth="1"/>`<br>`
+<ReturnPipe insulationThick="0.055549999999999995" insulationkValue="0.023" buriedDepth="1"/>`<br>`
+</PipePair>`
 
 
