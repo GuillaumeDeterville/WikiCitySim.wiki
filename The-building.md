@@ -17,5 +17,133 @@ The tag **building** contains also information about the heat, cool and domestic
 
 They are three tanks of 0.01 m3 of a liquid of density 1000 kg/m3, specific heat of 4180 J/(kg K), the thermal losses of the tank are of 20 W/K, the requested temperature range is between 20°C and 35°C and then 90°C as the critical temperature for the heat tank, 5°C and 20°C for the cool tank and the range is between 50°C and 70°C with a critical temperature of 90°C for the DHW tank and its inlet temperature of the water is given as 5°C.
 
+# Zone
+
+In each Tag Building there are as many Tags Zones as necessary to describe the building. Each Zone corresponds to a thermal zone and contains Walls, Roofs, Floors, Surfaces and ZoneSurfaces.
+Moreover, it contains the zone id, volume, the total losses due to linear and ponctual thermal bridges and if the zone is situated on the ground floor. 
+
+### Example 
+
+`<Zone id="1" Volume="1179.0686399999995" Psi="0.3" GroundFloor="false">`<br>`
+ <Occupants ...>`<br>`
+<Walls ... >`<br>`
+...`<br>`
+< /Walls>`<br>`
+<Roofs ... >`<br>`
+...
+</Roofs>`<br>`
+<Floors ... >`<br>`
+...
+</Floors>`<br>`
+ <ZoneSurface ... >`<br>`
+ ... </ZoneSurface>`<br>`
+ </Zone>`
+
+It defines a zone with an id of 1, a volume of about 1179 m3, total losses due to thermal bridges of 0.3 W/K and not at the ground level. Moreover, the Zone may contain Occupants, Walls, Roofs, Floors and ZoneSurfaces that are defined in what follows.
+
+## Occupants
+
+In each Tag **Zone** there is Tag **Occupants**, which is necessary to describe occupant profile. Each occupant contains number of occupants, reference to the type of yearly occupant profile, simulation type (deterministic or stochastic) and activity type. Moreover, number of occupants can also be defined as occupants per unit area depending on the type of building (hotel, residential, mall etc).
+
+`<Occupants n="10.0" type="1" stochastic="true" activityType="1" DHWType="1"/>`
+
+It defines number of occupants as 10, yearly occupant profile type is 1 and stochastic is true which corresponds to stochastic simulation, activity type is 1 and finally DHWType is 1.
+Note: by default when stochastic is not given for the simulation, it will be assumed as false. Hence, a deterministic simulation will be performed.
+
+## Walls 
+
+In each Tag **Zone** there are as many Tags **Walls** as necessary to describe the building. Each wall contains a reference to the wall type that contains its physical information for a simulation with thermal inertia, or just a U-value for a simplier approximation. The information is completed by the short wave reflectance of the wall, its glazing ratio, the glazing's G-value, U-value and openable ratio. Moreover, it contains the vertices of the wall. 
+
+### Example 
+
+`<Wall id="57" type="7" ShortWaveReflectance="0.2" GlazingRatio="0.3" GlazingGValue="0.7" GlazingUValue="1.4" OpenableRatio="0.5">`<br>`
+<V0 x="156.28604298012556" y="2.6159466366386184" z="0.0"/>`<br>`
+<V1 x="56.33630857784846" y="2.6159466366386184" z="0.0"/>`<br>`
+<V2 x="56.33630857784846" y="2.6159466366386184" z="20.0"/> `<br>`
+<V3 x="156.28604298012556" y="2.6159466366386184" z="20.0"/>`<br>`
+ </Wall>`
+
+It defines a wall with 4 vertices, of type 7, with all other parameters easily readable in the XML format. The walls can be fitted with photo-voltaic panels and/or solar heaters, and for that the Wall tag can be completed with details about the panel(s).
+
+### Example 
+
+`<Wall id="57" type="7" ShortWaveReflectance="0.2" GlazingRatio="0.3" GlazingGValue="0.7" GlazingUValue="1.4" OpenableRatio="0.5">`<br>`
+<PV pvRatio="0.5" Pmp="120" Ac="1.07" Tref="25" Tcnoct="47" muVoc="-0.08" Vmp="16.8"/>`<br>`
+<ST stRatio="0.1" eta0="0.778" a1="3.59" a2="0.0096"/>`<br>`
+<V0 x="156.28604298012556" y="2.6159466366386184" z="0.0"/>`<br>`
+ <V1 x="56.33630857784846" y="2.6159466366386184" z="0.0"/>`<br>`
+<V2 x="56.33630857784846" y="2.6159466366386184" z="20.0"/>`<br>`
+<V3 x="156.28604298012556" y="2.6159466366386184" z="20.0"/>`<br>`
+</Wall>`
+
+It defines that PV panels from BP Solar identified by SX-120S cover 50% of the wall (pvRatio) are installed together with a solar heater Conergy Aldo 240 that covers 10% of the wall. Moreover the wall is not referring to a wall type, but rather giving a U-value. This also defines solar thermal panel with 10% of wall cover, efficiency as 77.8% (eta0) and a1 (3.59) and a2 (0.0096) are the heat loss coefficients that can be obtained from the specification sheet from the manufacturer.
+Note: by default when no openableRatio is given for the glazings, its value is assumed to be 25%. In a thermal zone, all the walls must have the same type, but not necessary the same U-values.
+
+## Roofs
+
+In each Tag **Zone** there are as many Tags **Roofs** as necessary to describe the building's roof. The roofs are a simplified version of the walls, they can be defined by roof type (for which the U-value will be calculated by the solver) or attributed directly with a roof U-value within a Composite.
+
+`<Roof id="55" type="9" ShortWaveReflectance="0.2" GlazingRatio="0.0" GlazingGValue="0.7" GlazingUValue="1.382436" OpenableRatio="0.5">`<br>`
+<V0 x="156.28604298012556" y="-87.43429282902677" z="20.0"/>`<br>`
+<V1 x="156.28604298012556" y="2.6159466366386184" z="20.0"/>`<br>`
+<V2 x="56.33630857784846" y="2.6159466366386184" z="20.0"/>`<br>`
+<V3 x="56.33630857784846" y="-87.43429282902677" z="20.0"/>`<br>`
+</Roof>`
+
+It defines a roof with 4 vertices and a composite of type 9, with all other parameters easily readable in the XML format. The roofs can be fitted with PV panels just like the walls. Also, roofs can be fitted with micro wind turbine and the Roof tag can be completed with details about the wind turbine and its location characteristics. 
+
+### Example 
+
+`<Roof id="55" type="9" ShortWaveReflectance="0.2" GlazingRatio="0.0" GlazingGValue="0.7" GlazingUValue="1.382436" OpenableRatio="0.5">`<br>`
+<MicroWindTurbine cutInSpeed="3" ratedSpeed="14" cutOutSpeed="16" c1="28.98" c2="-66.63" c3="180.8" airDensity="1.2" Height="2" Gamma="0.25" Alpha="0.67"/>`<br>`
+<V0 x="156.28604298012556" y="-87.43429282902677" z="20.0"/>`<br>`
+ <V1 x="156.28604298012556" y="2.6159466366386184" z="20.0"/>`<br>`
+<V2 x="56.33630857784846" y="2.6159466366386184" z="20.0"/>`<br>`
+<V3 x="56.33630857784846" y="-87.43429282902677" z="20.0"/>`<br>`
+ </Roof>`
+
+It defines a MicroWindTurbine with cut-in speed of 3 m/s, rated speed of 12 m/s, cut-out speed of 16 m/s and curve fitting coefficients c1, c2 and c3. These coefficients can be obtained by fitting the power curve obtained from the manufactures with a polynomial function between the cut-in speed and the rated speed. For example, in the Figure below, the power curve is fitted from 3 m/s to 14 m/s and c1 is 28.96, c2 is -66.63 and c3 is 180.8.
+The airDensity parameter of 1.2 kg/m3 is the atmospheric air density in which the micro wind turbine was tested and provided in the specification sheet from the manufacturer. The turbine hub height is 2 m, and Alpha of 0.25 and Gamma of 0.67 are parameters from the terrain description around the turbine (see the Table below).
+Note: the micro wind turbine uses the building height (z coordinate of the centroid of the roof) in the model where the z-axis origin is taken at the meteorological station altitude.
+
+## Floors 
+
+In each Tag **Zone** there are as many Tags **Floors** as necessary to describe the building's ground floor. A floor represents the surface area considered in contact with the soil and its conductance is computed from the Composite given as a reference or attributed directly with the U-value given in the Composite. 
+
+### Example 
+
+`<Floor id="54" type="10">
+<V0 x="56.33630857784846" y="-87.43429282902677" z="0.0"/>`<br>`
+ <V1 x="56.33630857784846" y="2.6159466366386184" z="0.0"/>`<br>` 
+<V2 x="156.28604298012556" y="2.6159466366386184" z="0.0"/>`<br>`
+ <V3 x="156.28604298012556" y="-87.43429282902677" z="0.0"/>`<br>`
+</Floor>`
+
+## ZoneSurface
+
+In each Tag **Zone** there are as many Tags **ZoneSurface** as necessary to describe the surfaces that interconnect the thermal zones. They need as primary information the Area of the surface, if the surface is vertical or not, the wall type and the id of the zone it is connected to.
+
+`<ZoneSurface Area="15" type="9" Vertical="true" LinkZone="2"/>`
+
+It refers to a vertical wall type number 9 of area 15m2 in contact with zone 2 
+
+## Shading 
+
+Some parts of the building may create shade on other parts but does not count towards the calculation of the heated volume, such as the overhanging roofs, for example. 
+To introduce this type of element, they must be added as a follow-up:
+
+`<Surface id="54" type="10” ShortWaveReflectance="0.2">`<br>`
+<V0 x="56.33630857784846" y="-87.43429282902677" z="0.0"/>`<br>`
+<V1 x="56.33630857784846" y="2.6159466366386184" z="0.0"/>`<br>`
+<V2 x="156.28604298012556" y="2.6159466366386184" z="0.0"/>`<br>`
+ <V3 x="156.28604298012556" y="-87.43429282902677" z="0.0"/>`<br>`
+</Surface>`
+
+Sometimes, ones has to be careful, if the surface has to generate shadow in two direction, the same element must appear two times. In both, there is the same vertices but in two opposite direction (v0-v1-v2-v3; v3-v2-v1-v0).
+
+
+
+
+
 
 
