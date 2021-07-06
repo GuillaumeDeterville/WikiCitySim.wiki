@@ -141,6 +141,36 @@ To introduce this type of element, they must be added as a follow-up:
 
 Sometimes, ones has to be careful, if the surface has to generate shadow in two direction, the same element must appear two times. In both, there is the same vertices but in two opposite direction (v0-v1-v2-v3; v3-v2-v1-v0).
 
+## Heattank 
+
+## Cooltank 
+
+## HeatSource
+
+The “prosumer” type represents the possibility to inject solar thermal heat into the **network**. To inject the heat, it pumps the fluid from return to supply at a desired mass flow rate to the setpoint temperature, with the setpoint differential pressure. Therefore it needs a pump and a flow control valve. To define these, the substation must have attribute “kvMaxFlowControlValve” which is the maximal flow coefficient of the flow control valve in m^3/h. The Substation must have child elements that define a Pump, a **TemperatureSetpoint** and a **PressureSetpoint.**
+
+### Example 
+
+`<HeatSource beginDay="258" endDay="135">`<br>`
+<Substation type="prosumer" kvMaxFlowControlValve="1000" designEpsilon="0.6" designTempDifference="40"
+designThermalPower="15000" linkedNodeId="2">`<br>`
+<TemperatureSetpoint type="constant" targetSupplyTemp="70"/>`<br>`
+<PressureSetpoint type="constant" targetPressureDiff="200000"/>`<br>`
+<Pump efficiencyPump="0.6" n0="1000" a0="1247180" a1="-1640.236" a2="-0.00016031"/> `<br>`
+</Substation>`<br>`
+</HeatSource>`
+
+## Substation
+
+To add a **substation** to a building, one must in the scope of tag **Building**, to either the HeatSource or CoolSource child element add the Substation tag. Substations must have attribute “linkedNodeId” which is the id of the SubstationNodePair to which it is linked. It also has attribute “designThermalPower” describing the nominal thermal power that can be exchanged at the substation, in Watts and always positive even if it is a CoolSource. It also has attribute “designTempDifference” which is the temperature difference the substation aims to have (especially at nominal power), in degrees Celsius and always positive. It also has attribute “designEpsilon”, a
+number between zero and one, describing the performance to exchange heat (linked to the effectiveness method, see documentation for further detail). Substations also have the attribute “type” which can be “simple” or “prosumer”. For the “simple” type, nothing more is needed. 
+
+### Example 
+
+`<CoolSource beginDay="136" endDay="257">`<br>`
+<Substation type="simple" designEpsilon="0.8" designTempDifference="10" designThermalPower="8000"
+linkedNodeId="39"/>`<br>`
+ </CoolSource>`
 
 
 
