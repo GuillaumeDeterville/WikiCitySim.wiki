@@ -1,6 +1,6 @@
 # The header 
 
-Each Climate File (in .cli format) starts with a header that contains the city, and its geographical position.
+Each Climate File (.cli format) starts with a header that contains the city, and its geographical position.
 
 ### Example 
 
@@ -26,4 +26,10 @@ Each Climate File contains meteorological data for a year, organized by day, mon
 | RH | Relative Humidity |    % |
 | RR | Precipitation |    mm |
 | N | Nebulosity |    Octas |
+
+The azimuth for the Wind direction are given as °North clockwise. 
+
+Your .cli file must be coded as a table. 
+
+### Example 
 
