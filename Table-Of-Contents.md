@@ -5,3 +5,12 @@ Here you can find the table of contents of this wiki. The diagrams below help yo
 ## Understand the diagrams
 
 There is 3 diagrams with a main Tag in the centre and all related branches. 
+##  CitySim XML guide 
+![](https://github.com/GuillaumeDeterville/monsiteweb/blob/main/diagrams%20%20CitySim.png)
+
+## The Diagram Building
+
+![](https://github.com/GuillaumeDeterville/monsiteweb/blob/main/Diagramme%20Building.png)
+
+## The diagram Energy Center
+![](https://github.com/GuillaumeDeterville/monsiteweb/blob/main/Diagramme%20EnergyCenter.png)
