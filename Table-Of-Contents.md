@@ -17,15 +17,15 @@ To have the information about any Tag please click on the next link :
 
 * [District](https://github.com/GuillaumeDeterville/github-slideshow/wiki/The-district)
 
-* [DHWYearProfile]()
+* [DHWYearProfile](https://github.com/GuillaumeDeterville/github-slideshow/wiki/The-occupant-Profile#dhw-profile)
 
-* [DHWDayProfile]()
+* [DHWDayProfile](https://github.com/GuillaumeDeterville/github-slideshow/wiki/The-occupant-Profile#dhw-profile)
 
-* [OccupancyYearProfile]()
+* [OccupancyYearProfile](https://github.com/GuillaumeDeterville/github-slideshow/wiki/The-occupant-Profile#the-occupant-profile)
 
-* [OccupancyDayProfile]()
+* [OccupancyDayProfile](https://github.com/GuillaumeDeterville/github-slideshow/wiki/The-occupant-Profile#the-occupant-profile)
 
-* [DeviceType]()
+* [DeviceType](https://github.com/GuillaumeDeterville/github-slideshow/wiki/The-occupant-Profile#device-types)
 
 * [Composite]()
 
@@ -76,19 +76,19 @@ To have the information about any Tag please click on the next link :
 ![](https://github.com/GuillaumeDeterville/monsiteweb/blob/main/Diagramme%20EnergyCenter.png)
 
 
-* [ThermalStation]()
+* [ThermalStation](https://github.com/GuillaumeDeterville/github-slideshow/wiki/DIstrict-Energy-Center#termalstation)
 
-* [Storage]()
+* [Storage](https://github.com/GuillaumeDeterville/github-slideshow/wiki/DIstrict-Energy-Center#storage)
 
 * [Network]()
 
-* [Pump]()
+* [Pump](https://github.com/GuillaumeDeterville/github-slideshow/wiki/DIstrict-Energy-Center#pump)
 
-* [PresureSetPoint]()
+* [PresureSetPoint](https://github.com/GuillaumeDeterville/github-slideshow/wiki/DIstrict-Energy-Center#presuresetpoint)
 
 * [TemperatureSetPoint]()
 
-* [Boiler]()
+* [Boiler](https://github.com/GuillaumeDeterville/github-slideshow/wiki/DIstrict-Energy-Center#boiler)
 
 * [NoodPair]()
 
