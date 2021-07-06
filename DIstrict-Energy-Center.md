@@ -1,6 +1,6 @@
 # The District Energy Center 
 
-The tag DistrictEnergyCenter must have as attributes its unique “id” number, and parameters of its heat transfer fluid : the heat capacity “Cp” in J/(kg*K), its mass density “rho” in kg/m^3 and its dynamic viscosity “mu”. For now, one can choose the dynamic viscosity among either “0.0004” or “Vogel-Fulcher-Tammann” options, which correspond to a constant value of 0.0004 Pa*s and the Vogel-Fulcher-Tammann empirical formula for water which depends on temperature.
+The tag **DistrictEnergyCenter** must have as attributes its unique “id” number, and parameters of its heat transfer fluid : the heat capacity “Cp” in J/(kg*K), its mass density “rho” in kg/m^3 and its dynamic viscosity “mu”. For now, one can choose the dynamic viscosity among either “0.0004” or “Vogel-Fulcher-Tammann” options, which correspond to a constant value of 0.0004 Pa*s and the Vogel-Fulcher-Tammann empirical formula for water which depends on temperature.
 
 ### Example 
 
